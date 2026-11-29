@@ -69,13 +69,13 @@
 
             
             <div class="container-fluid">
-                <hr class="w-80 border border-3 mt-3">
+                <hr class="border border-3 mt-3">
                 <p class="rounded-1 justify-content-start">
                     Pour résumer brièvement qui je suis un étudiant en Licence d'Informatique à Sorbonne Université qui s'intéresse au 
                     monde du développement Web et Logiciel. Je suis actuellement en recherche de stage pour renforcer et appliquer mes 
                     connaissances en la matière. N'hésitez pas à jeter un œil à mes différents projets ainsi qu'à moi et mon parcours !
                 </p>
-                <hr class="w-80 border border-3 mt-3">
+                <hr class="border border-3 mt-3">
             </div>
 
             <div class="container-fluid border border-5 bg-light">
@@ -103,7 +103,7 @@
                     projet pour voir en détail sur mon GitHub <i class="bi bi-github"></i>.
                 </p>
 
-                <hr class="w-80 border border-3 border-black mt-3">
+                <hr class="border border-3 border-black mt-3">
                 
                 <h3 class="fw-bold mb-3 text-decoration-underline">Universitaires :</h3>
 
@@ -344,7 +344,7 @@
                     </article>
                 </div>
 
-                <hr class="w-80 border border-3 border-black mt-4">
+                <hr class="border border-3 border-black mt-4">
 
                 <h3 class="fw-bold mb-3 text-decoration-underline">Professionels :</h3>
                 <div class="row">
@@ -526,28 +526,28 @@
                 <div class="row">
                     <div class="col-sm-6 mb-3">
                         <label for="nom" class="form-label fw-bold">Nom</label>
-                        <input type="text" class="form-control" id="nom" required pattern="[A-Za-zÀ-ÿ\s-]+" placeholder="Saisissez votre nom">
+                        <input type="text" class="form-control" id="nom" name="nom" required pattern="[A-Za-zÀ-ÿ\s-]+" placeholder="Saisissez votre nom">
                     </div>
 
                     <div class="col-sm-6 mb-3">
                         <label for="prenom" class="form-label fw-bold">Prénom</label>
-                        <input type="text" class="form-control" id="prenom" required pattern="[A-Za-zÀ-ÿ\s-]+" placeholder="Saisissez votre prénom">
+                        <input type="text" class="form-control" id="prenom" name="prenom" required pattern="[A-Za-zÀ-ÿ\s-]+" placeholder="Saisissez votre prénom">
                     </div>
                 </div>
 
                     <div class="mb-3">
                         <label for="email" class="form-label fw-bold">Email</label>
-                        <input type="email" class="form-control" id="email" required placeholder="Saisissez votre adresse mail">
+                        <input type="email" class="form-control" id="email" name="email" required placeholder="Saisissez votre adresse mail">
                     </div>
 
                     <div class="col-12 mb-3">
                         <label for="objet" class="form-label fw-bold">Objet</label>
-                        <input type="text" class="form-control" id="objet" required placeholder="Saisissez l'objet de votre message">
+                        <input type="text" class="form-control" id="objet" required name="objet" placeholder="Saisissez l'objet de votre message">
                     </div>
 
                     <div class="mb-3">
                         <label for="message" class="form-label fw-bold">Message</label>
-                        <textarea class="form-control" id="message" rows="5" required placeholder="Saisissez votre message"></textarea>
+                        <textarea class="form-control" id="message" rows="5" required name="message" placeholder="Saisissez votre message"></textarea>
                     </div>
                 
                 <button type="submit" class="btn btn-primary">Envoyer</button>
