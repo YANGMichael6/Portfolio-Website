@@ -1,4 +1,4 @@
-/* couleur du site dégradé bleu et changement de police */
+/* fond de couleur du site dégradé bleu et changement de police */
 body {
     background: linear-gradient(135deg, #0088ff, #00245a);
     background-attachment: fixed;
@@ -8,6 +8,10 @@ body {
 /* animation de scroll plus doux */
 html {
     scroll-behavior:smooth;
+}
+
+section {
+    scroll-margin-top: 100px;
 }
 
 /* titre couleur bleu */
