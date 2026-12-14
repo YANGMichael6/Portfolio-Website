@@ -1,6 +1,7 @@
 /* couleur du site dégradé bleu et changement de police */
 body {
     background: linear-gradient(135deg, #0088ff, #00245a);
+    background-attachment: fixed;
     font-family: Arial, sans-serif;
 }
 
